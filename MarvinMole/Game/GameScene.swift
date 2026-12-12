@@ -41,7 +41,7 @@ class GameScene: Scene {
     /// Have the fanfare and the closing of the cabinets finished, so the "level completed" popup can be shown?
     private var isCompletionFinished = false
 
-    /// Short fanfares, one picked at random each time (Artwork/Music/compose_fanfare.py):
+    /// Short fanfares, one picked at random each time:
     /// "Food Away!", "Tidy Cupboards", "Call and Answer" and "Happy Dance"
     private let fanfares = (1 ... 4).map {
         SKAction.playSoundFileNamed("Fanfare\($0).m4a", waitForCompletion: true)
@@ -255,6 +255,9 @@ class GameScene: Scene {
     /// - Parameter view: The view that is presenting the scene
     override func didMove(to view: SKView) {
         swipeRecognizers.forEach { view.addGestureRecognizer($0) }
+        // no music while playing, however the level was started (the menu's and the progress scene's
+        // buttons fade it out already)
+        MusicPlayer.shared.fadeOut(duration: 1.0)
     }
 
     override func willMove(from view: SKView) {

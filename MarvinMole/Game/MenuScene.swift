@@ -173,7 +173,7 @@ class MenuScene: DrippingScene {
         // the music keeps playing (e.g. into the demo); it fades out when a game starts
     }
 
-    /// Background music: "Tunnel Tiptoe", an original loop rendered by Artwork/Music/compose_menu_music.py
+    /// Background music: "Tunnel Tiptoe", an original loop
     private static let musicFile = "MenuMusic.m4a"
 
     /// Loops the background music; carries on if it is already playing (back from the demo)

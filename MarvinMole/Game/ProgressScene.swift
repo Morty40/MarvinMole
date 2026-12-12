@@ -103,6 +103,6 @@ class ProgressScene: DrippingScene {
         // the music fades out when the next level starts
     }
 
-    /// Background music: "Hurry Along", an original loop rendered by Artwork/Music/compose_progress_music.py
+    /// Background music: "Hurry Along", an original loop
     private static let musicFile = "ProgressMusic.m4a"
 }

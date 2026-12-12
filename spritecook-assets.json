@@ -1,0 +1,231 @@
+{
+  "assets": [
+    {
+      "asset_id": "f63a5c04-d70d-423b-8723-3ca7848eec66",
+      "label": "Marvin reference (crop of LevelsCompleteBackground)"
+    },
+    {
+      "asset_id": "03dc2c27-3cbd-40cd-a37f-b767db6cfc35",
+      "label": "Marvin idle frame 1 (standing), 1024px"
+    },
+    {
+      "asset_id": "bdebd3ea-918c-438c-aa7d-2648b53c5aa8",
+      "label": "Marvin idle blink edit, 1024px"
+    },
+    {
+      "asset_id": "8351889e-9f34-418a-9d62-805c1a3ec8cc",
+      "label": "Marvin idle standing, pass 2 (chunkier); head enlarged 1.3x locally"
+    },
+    {
+      "asset_id": "57b3a72e-9cc7-4720-ab3f-9d469fed13f3",
+      "label": "Marvin idle pass 2 upload (head 1.3x)"
+    },
+    {
+      "asset_id": "75d15d6e-713f-40c1-806d-d5c297afdd59",
+      "label": "Marvin idle pass 3 standing (bigger feet, broader shoulders)"
+    },
+    {
+      "asset_id": "72784234-5a08-4ed2-9697-94ff865715d1",
+      "label": "Marvin idle pass 3 blink"
+    },
+    {
+      "asset_id": "ef3cd836-a103-4e93-9d8f-8531b63f114a",
+      "label": "Marvin idle pass 4 standing (bigger feet and paws)"
+    },
+    {
+      "asset_id": "64203cd5-84a3-469c-96ab-7713c37e2778",
+      "label": "Marvin idle pass 4 blink"
+    },
+    {
+      "asset_id": "8693a555-f8e2-4015-82bb-0c825c3dc1c1",
+      "label": "Marvin idle pass 5 standing (bigger feet, paws, shoulders)"
+    },
+    {
+      "asset_id": "444519de-03fc-4260-a6ba-5f4e15a7a6c1",
+      "label": "Marvin idle pass 5 blink"
+    },
+    {
+      "asset_id": "13a7d566-7ef0-4f17-aa13-34456b4d925c",
+      "label": "Marvin pass 6 upload (feet enlarged 1.3x locally)"
+    },
+    {
+      "asset_id": "167f3921-2c01-41cf-94f6-3016fa0f75e5",
+      "label": "Marvin idle pass 6 standing (big feet, cleaned)"
+    },
+    {
+      "asset_id": "6ec1f1b7-59fa-4330-aa54-44645a5920f1",
+      "label": "Marvin idle pass 6 blink"
+    },
+    {
+      "asset_id": "1c636c42-bc93-4df4-8841-5c81e258ebf1",
+      "label": "Marvin idle pass 6 feet edit, variation 2 (base of final)"
+    },
+    {
+      "asset_id": "dccaa0d5-427b-4df7-acbd-41b324e31f95",
+      "label": "Upload of local final (feet 1.2x, head 1.1x)"
+    },
+    {
+      "asset_id": "7ee95ef6-503c-4763-99da-9a4505287100",
+      "label": "FINAL Marvin idle standing, clean SpriteCook redraw"
+    },
+    {
+      "asset_id": "0f8973d6-3b4b-4c0c-a797-9852af1229b5",
+      "label": "FINAL Marvin idle blink"
+    }
+  ],
+  "notes": "Final idle: SpriteCook redraw 7ee95ef6-503c-4763-99da-9a4505287100 (standing) and 0f8973d6-3b4b-4c0c-a797-9852af1229b5 (blink); breath frame is a local 3 px squash of standing.",
+  "walk_and_fur_pass": {
+    "fur_refs": {
+      "front": "7d5f0d41-fc31-479b-b9a4-4d444947fa79",
+      "side": "5f798590-c522-48f3-9c5a-46c8ac5a9d0c",
+      "front2": "3312495a-e83e-4c7c-9248-5f14a4cb24c8"
+    },
+    "idle_fur": {
+      "standing": "dd2899b1-acd5-42a4-8648-58df19f03fea",
+      "blink": "b40bfe15-9416-47c8-a9ab-574a33d2a8b5"
+    },
+    "views_fur": {
+      "side_left": "4cee1253-e649-48b8-8018-a1af368df9e4",
+      "back": "6d058d5b-c4cf-45c9-9224-597e5f8821e7"
+    },
+    "walk_poses": {
+      "side_stride_a": "32ebb246-b4df-439a-aa25-54d389eef7d3",
+      "side_stride_b": "e957c8e0-f4b7-4cd1-97e4-532327e73fbe",
+      "side_passing": "090a216d-f1f9-4157-94e0-7b937f3715e9",
+      "front_lift_right": "b87500f7-9db3-4559-b56f-f680dfea956f",
+      "front_lift_left": "60b9143c-216e-445e-b4cf-1830164ced21",
+      "back_lift_left": "4a75a820-88fc-4cbf-b085-30f9a8b21060",
+      "back_lift_right": "3169ce49-14a0-48b3-937f-96ccfb999779"
+    },
+    "notes": "Fur gradient (light tan near snout, grey-brown toward back) from background art. Walk sheets are 8 frames built locally from these poses: side A,A,P,P,B,B,S,S; front/back S,R,R,S,S,L,L,S with 1px bob; Right = mirrored Left; back head colour warmed locally to match side crown.",
+    "sha12_MarvinWalkLeft": "e68d9a443d32",
+    "sha12_MarvinWalkRight": "653e1ddf7229",
+    "sha12_MarvinWalkUp": "2ec9e39dad23",
+    "sha12_MarvinWalkDown": "6415e980bd47",
+    "sha12_MarvinIdle": "f4a6f8a194b0",
+    "side_walk_cycle_v2": {
+      "model": "gpt-image-2.5-sunburst edits of side_left 4cee1253",
+      "contact_a": "031d7738-336e-4d30-a1da-5779f6288441",
+      "recoil_a": "cf1da490-db6a-4fb5-9be1-e0af7b534833",
+      "passing_a": "9620d4e2-3b15-4324-beae-a34dcd474ded",
+      "high_a": "4344ca76-7628-47ca-9514-2e5dec52d62a",
+      "contact_b": "17c59b69-e514-45e5-8114-93ba6b7fe608",
+      "recoil_b": "e8327a11-4b0e-4c57-b027-5fac652bfd2e",
+      "passing_b": "ec116610-3adc-4a39-802a-c507447f0b4d",
+      "high_b": "750e22c1-ca53-4675-a460-7c2ef72f58d5",
+      "notes": "Built with build_side2.py: head scaled to idle size and anchored at back of head; legs below the shirt line stretched 0.84-0.97x so feet land on row 64 with bob [1,2,1,0,1,2,1,0]; Right = mirror of Left."
+    },
+    "side_push_cycle": {
+      "model": "gpt-image-2.5-sunburst edits of side_walk_cycle_v2 poses (arms stretched forward)",
+      "contact_a": "38e12b64-e9c3-4da2-b0e6-d354e95e1f07",
+      "recoil_a": "95fa9420-db3b-45f4-a3d5-15cc225b1a39",
+      "passing_a": "545f19c9-7d97-4b9e-81ac-9e0bf03a60be",
+      "high_a": "a4903662-a3be-489c-bf66-846a3a220b9d",
+      "contact_b": "474f9ac4-ce9c-4ce7-9670-87d86a4032bf",
+      "recoil_b": "47c08e18-586e-468d-b310-020b16d1961d",
+      "passing_b": "cd0df75e-4932-497c-a72c-f89f806c56e1",
+      "high_b": "29bd33b0-7781-422c-a692-2bc5c6b5960f",
+      "unused_variation": "245316b0-027e-4794-ba55-3b5b8aba57d1",
+      "notes": "build_push.py = build_side2.py plus fit-to-64: legs squeezed horizontally up to 7% on wide frames, per-frame shift up to 2 px. Right = mirror of Left.",
+      "MarvinPushLeft.png_sha12": "b65b1a77bfaa",
+      "MarvinPushRight.png_sha12": "0a9dc8646cd8"
+    },
+    "side_push_cycle_short_arms": {
+      "method": "shortarm.py (arm cut behind cuff, paws moved back so their front is level with the pink nose) then gemini-nano-banana-3 seam cleanup, then build_push.py",
+      "arm_length_options_contact_frame": {
+        "A_past_snout": "c62d72e0-d405-40fd-85c2-1ede43647c87",
+        "B_level_chosen": "447ad39c-b1e5-4632-9c97-093991cdb420",
+        "C_behind_snout": "d6f5428a-895c-464c-b11e-31a0e5a9f94b"
+      },
+      "contact_a": "447ad39c-b1e5-4632-9c97-093991cdb420",
+      "recoil_a": "a9c7f98d-5526-473e-bf5c-a92f12c0bd36",
+      "passing_a": "772cbde2-4c81-4f60-9e51-11522800b62c",
+      "high_a": "151e2842-045a-4047-a125-a5546455c1a0",
+      "contact_b": "7fe777cb-0c07-42b6-b1ff-7c2cad625d4d",
+      "recoil_b": "ec1eed7e-0610-453f-89de-94a34e363140",
+      "passing_b": "6109c5d1-36d1-4a87-899f-240831a48abb",
+      "high_b": "01ed212b-b0a5-44ac-b15d-4b3977e609b0",
+      "MarvinPushLeft.png_sha12": "b65b1a77bfaa",
+      "MarvinPushRight.png_sha12": "0a9dc8646cd8"
+    },
+    "updown_walk_cycle_v2": {
+      "model": "gpt-image-2.5-sunburst edits of front dd2899b1 / back 6d058d5b",
+      "front": {
+        "contact": "d211207e-1980-421b-a709-ecd49f0c8ed0",
+        "recoil": "6720eaec-4936-4432-b0da-6ca85da353b4",
+        "passing": "10f43069-a782-4097-9fe1-9e6544e164c0",
+        "high": "b7397c61-9bfe-42e0-8203-af0ea46892bb",
+        "unused_variation": "09aeae4d-4f32-4f6a-bc72-4371be70a5f3"
+      },
+      "back": {
+        "contact": "2382ef04-6d20-4215-a4bb-daeb1e68b0ca",
+        "recoil": "d0fc6b17-78ed-49a4-8760-79a6a6774b3a",
+        "passing": "74525791-6e4e-460f-81bc-1c6e0490d6a8",
+        "high": "2236f332-f15f-49ea-8df5-d973126d66fe",
+        "unused_variation": "aad807b7-e934-43ef-a6d8-b88b678daf64"
+      },
+      "notes": "build_fb.py: frames 5-8 are frames 1-4 mirrored; bob [1,2,1,0,1,2,1,0] like the side walk; front head height = idle (zc2/16), back head width 46 px; body below the shirt line widened 1.15 (front) / 1.22 (back) to match idle shoulders; back heads warmed with backhead2.py. Walk down: head replaced by the idle frame-0 head (idlehead.py), aligned to each frame's bob.",
+      "MarvinWalkDown.png_sha12": "b37ff4a0f5c1",
+      "MarvinWalkUp.png_sha12": "da8b1bf2da88"
+    },
+    "updown_push_cycle": {
+      "model": "gpt-image-2.5-sunburst edits of updown_walk_cycle_v2 poses (arms only)",
+      "front": {
+        "contact": "07bf8767-d57b-4877-89cf-c42c0d2505b3",
+        "recoil": "6af69e45-96e8-47f7-8397-3b6b26dfba74",
+        "passing": "bf068ccd-323c-4e84-90e4-681316aa334f",
+        "high": "1aeb7215-8649-4429-9359-f04e3c38918e"
+      },
+      "back": {
+        "contact": "abba0715-d968-4c8e-b550-ab10427998f5",
+        "recoil": "56028971-f029-424b-8ba6-5d452b92c213",
+        "passing": "d7eba402-ffcc-435b-89ef-c5d5da412947",
+        "high": "18c1e43b-b870-4a6a-a059-72f218e2e07a"
+      },
+      "unused": [
+        "985d1ab4-bb05-489c-bdb8-6bb9baaf170c",
+        "072416fa-c4a2-467f-92a5-99619205c3a7",
+        "3822b37d-2d88-4e78-8054-f69dc7ab716c",
+        "1860f8d7-ec8d-4b31-98b2-7adb333fb0a6"
+      ],
+      "notes": "Frames 5-8 mirror 1-4. Push down: idle head, paws layered in front, belly and legs widened 1.14. Push up: same build as walk up. Front set superseded by push_down_low_paws.",
+      "MarvinPushUp.png_sha12": "1e3e8672547a"
+    },
+    "push_down_low_paws": {
+      "model": "gpt-image-2.5-sunburst edits of updown_push_cycle front poses",
+      "contact": "9c071926-fe4a-4f1e-9040-9f94ebed44b9",
+      "recoil": "22b8e06c-a665-455b-91ff-930df273cfd9",
+      "passing": "a90b6ed6-865b-4de3-8034-81e36d5561d4",
+      "high": "6ffca4b9-4801-4457-98b8-d1051551cc95",
+      "unused": [
+        "94eb5177-5b7b-4a7c-a58c-264f79c98ed9"
+      ],
+      "notes": "Installed push down. Contact-pose arms reused on all frames; idle head; frames 5-8 mirror 1-4.",
+      "MarvinPushDown.png_sha12": "aa869be2e1e8"
+    },
+    "edge_cleanup": {
+      "notes": "Local pass over all nine Marvin sheets (no generation): anti-aliased contour, thin dark outline tinted by local colour, light halo and rim removed, front whiskers redrawn.",
+      "MarvinIdle.png_sha12": "b21e5d28c1b6",
+      "MarvinPushDown.png_sha12": "aa869be2e1e8",
+      "MarvinPushLeft.png_sha12": "b65b1a77bfaa",
+      "MarvinPushRight.png_sha12": "0a9dc8646cd8",
+      "MarvinPushUp.png_sha12": "1e3e8672547a",
+      "MarvinWalkDown.png_sha12": "b37ff4a0f5c1",
+      "MarvinWalkLeft.png_sha12": "cde751083800",
+      "MarvinWalkRight.png_sha12": "5537358691da",
+      "MarvinWalkUp.png_sha12": "da8b1bf2da88"
+    },
+    "back_head_relight": {
+      "notes": "Walk up and push up: back of head reshaded locally with one fixed top-left light in all frames; shape unchanged.",
+      "MarvinWalkUp.png_sha12": "da8b1bf2da88",
+      "MarvinPushUp.png_sha12": "1e3e8672547a"
+    },
+    "side_head_brightness": {
+      "notes": "Walk and push left/right: head brightness equalised across frames with a hue-preserving gain; shape unchanged.",
+      "MarvinWalkLeft.png_sha12": "cde751083800",
+      "MarvinWalkRight.png_sha12": "5537358691da",
+      "MarvinPushLeft.png_sha12": "b65b1a77bfaa",
+      "MarvinPushRight.png_sha12": "0a9dc8646cd8"
+    }
+  }
+}
