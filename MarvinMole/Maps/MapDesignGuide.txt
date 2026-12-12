@@ -25,7 +25,7 @@ Easy Levels:
 
 
 Medium:
-- Number of levels: 20
+- Number of levels: 10
 - Number of boxes per level:  4-8
 - Width of map: 8-16
 - Height of map: 6-12
@@ -33,7 +33,7 @@ Medium:
 
 
 Hard:
-- Number of levels: 30
+- Number of levels: 10
 - Number of boxes per level: 8-16
 - Width of map: 10-20
 - Height of map: 8-16

@@ -11,10 +11,10 @@ import Testing
 
 struct LevelTests {
 
-    /// All levels, in every collection
+    /// All levels, in every collection, and the extra ones, which aren't in the game
     static let resources = MapManager.MapCollection.allCases.flatMap { collection in
         (1 ... collection.count).map { String(format: collection.resourceName, $0) }
-    }
+    } + (1 ... 30).map { String(format: "Extra%02d", $0) }
 
     /// Every level loads, has a title, one hero, and as many boxes as goals
     @Test(arguments: resources) func levelLoads(resource: String) async throws {

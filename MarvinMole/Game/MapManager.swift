@@ -26,8 +26,8 @@ final class MapManager {
         var count: Int {
             switch self {
             case .easy: return 10
-            case .medium: return 20
-            case .hard: return 30
+            case .medium: return 10
+            case .hard: return 10
             }
         }
         
