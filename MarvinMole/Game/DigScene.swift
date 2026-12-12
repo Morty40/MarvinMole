@@ -327,14 +327,17 @@ class DigScene: Scene {
             if !isResting, let move = steps.first, let position = map.heroPosition {
                 steps.removeFirst()
                 let next = Cell(x: position.x, y: position.y).moved(move)
-                if !map.tileAt(x: next.x, y: next.y).isFloor {
+                let isDigging = !map.tileAt(x: next.x, y: next.y).isFloor
+                if isDigging {
                     // new ground: dig it out as Marvin moves in
                     dig(next)
                     mapView.redrawTiles(map)
                     updateView(animated: true)
                 }
                 _ = map.makeMove(move)
-                hero.run(hero.actionFor(move: move, distance: 32, duration: stepDuration))
+                // digging, he pushes the dirt away in front of him; through his tunnels he just walks
+                hero.run(hero.actionFor(move: isDigging ? move.asPush : move,
+                                        distance: 32, duration: stepDuration))
             } else {
                 hero.idle()
             }

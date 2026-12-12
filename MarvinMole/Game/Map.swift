@@ -103,6 +103,16 @@ class Map {
         var isPush: Bool {
             [.pushLeft, .pushRight, .pushUp, .pushDown].contains(self)
         }
+        
+        /// The push in the same direction
+        var asPush: Move {
+            switch self {
+            case .walkLeft, .pushLeft: .pushLeft
+            case .walkUp, .pushUp: .pushUp
+            case .walkRight, .pushRight: .pushRight
+            case .walkDown, .pushDown: .pushDown
+            }
+        }
     }
     
     static func movesFrom(lurd: String) -> [Move] {
